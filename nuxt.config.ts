@@ -28,7 +28,7 @@ export default defineNuxtConfig({
         { property: 'og:image:height', content: '630' },
       ],
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
         // Original compiled stylesheets, served verbatim from public/_nuxt/
         { rel: 'stylesheet', href: '/_nuxt/entry.8924fc0b.css' },
         { rel: 'stylesheet', href: '/_nuxt/FooterSection.4df342f3.css' },

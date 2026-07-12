@@ -21,8 +21,8 @@ const benefits = [
   {
     title: 'Scholarships & sponsored courses',
     description: 'Selected ambassadors receive fully or partially sponsored learning opportunities to grow their skills.',
-    iconBg: '#3B82F6',
-    bgColor: '#DBEAFE',
+    iconBg: '#0EA5A5',
+    bgColor: '#D1FAE5',
     icon: 'graduation-cap',
   },
   {
@@ -107,7 +107,7 @@ onBeforeUnmount(stopAutoplay)
       <div class="flex items-center justify-center gap-4 mt-8">
         <button
           type="button"
-          class="w-12 h-12 rounded-full border-2 border-[#E5E7EB] flex items-center justify-center hover:border-[#0347F5] hover:text-[#0347F5] transition-colors"
+          class="w-12 h-12 rounded-full border-2 border-[#E5E7EB] flex items-center justify-center hover:border-[#16A34A] hover:text-[#16A34A] transition-colors"
           aria-label="Previous slide"
           @click="scrollByCards(-1)"
         >
@@ -115,7 +115,7 @@ onBeforeUnmount(stopAutoplay)
         </button>
         <button
           type="button"
-          class="w-12 h-12 rounded-full border-2 border-[#E5E7EB] flex items-center justify-center hover:border-[#0347F5] hover:text-[#0347F5] transition-colors"
+          class="w-12 h-12 rounded-full border-2 border-[#E5E7EB] flex items-center justify-center hover:border-[#16A34A] hover:text-[#16A34A] transition-colors"
           aria-label="Next slide"
           @click="scrollByCards(1)"
         >

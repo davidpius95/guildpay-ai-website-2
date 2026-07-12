@@ -1,5 +1,18 @@
-<svg width="150" height="18" viewBox="0 0 150 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M6.4577 4.31807L11.8782 10.1359C11.9502 10.2132 11.9337 10.3429 11.8452 10.3962L6.49706 13.6383C6.43943 13.6734 6.40413 13.7387 6.40413 13.8098L6.40405 16.9971C6.40405 17.1724 6.60114 17.2598 6.71649 17.1359L11.3731 12.1318C12.1281 11.3205 12.5523 10.2204 12.5523 9.07282C12.5523 7.31607 11.9028 5.63146 10.7468 4.38922L6.71657 0.0581521C6.60122 -0.065804 6.40413 0.022167 6.40413 0.196942L6.40405 4.17829C6.40405 4.23118 6.42329 4.28114 6.4577 4.31807Z" fill="#0347F5"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M6.14818 9.07267C6.14818 7.31592 5.49867 5.63131 4.34269 4.38907L0.312477 0.0579995C0.197129 -0.0659566 0 0.0220144 0 0.19679V4.17813C0 4.23103 0.0191961 4.28098 0.0535671 4.31792L5.47412 10.1358C5.54604 10.2131 5.52954 10.3428 5.44103 10.3961L0.0929298 13.6382C0.035296 13.6733 0 13.7385 0 13.8097V16.9969C0 17.1723 0.197129 17.2597 0.312477 17.1357L4.96898 12.1317C5.72397 11.3204 6.14818 10.2203 6.14818 9.07267Z" fill="#0347F5"/>
-<text x="16" y="14.3" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.5" fill="#0A0D14">GuildPay</text>
+<svg viewBox="0 0 214 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GuildPay AI">
+  <g>
+    <circle cx="24" cy="22.5" r="19.5" fill="none" stroke="#16A34A" stroke-width="3.2"/>
+    <path d="M10 37 L4.5 45 L16 39.5 Z" fill="#16A34A"/>
+    <rect x="19.5" y="12.8" width="15" height="6.4" rx="1.6" fill="#2DD4BF"/>
+    <rect x="12.5" y="16.5" width="24.5" height="18.5" rx="3.4" fill="#1F2A30"/>
+    <circle cx="34.4" cy="25.8" r="1.9" fill="#2DD4BF"/>
+    <path d="M24 19.6 L31.2 22.2 V28.4 C31.2 33.2 27.8 36.4 24 38 C20.2 36.4 16.8 33.2 16.8 28.4 V22.2 Z" fill="#12A150" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M24 29 L24 24.4 M24 29 L20.8 25.9 M24 29 L27.2 25.9 M24 29 L24 33.2" stroke="#ffffff" stroke-width="1.25" stroke-linecap="round"/>
+    <circle cx="24" cy="29" r="1.9" fill="#ffffff"/>
+    <circle cx="24" cy="23.8" r="1.15" fill="#ffffff"/>
+    <circle cx="20.3" cy="25.4" r="1.05" fill="#ffffff"/>
+    <circle cx="27.7" cy="25.4" r="1.05" fill="#ffffff"/>
+    <circle cx="24" cy="33.6" r="1.05" fill="#ffffff"/>
+  </g>
+  <text x="52" y="31.5" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="-1" fill="#243038">GuildPay</text>
+  <text x="182" y="31.5" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#16A34A">AI</text>
 </svg>
