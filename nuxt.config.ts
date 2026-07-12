@@ -42,4 +42,22 @@ export default defineNuxtConfig({
     },
   },
   css: ['~/assets/css/inline-critical.css'],
+  // Performance: prerender every page to static HTML at build time (no
+  // per-request SSR work) and pre-compress all assets, so responses are
+  // instant and transfers are small.
+  experimental: {
+    payloadExtraction: true,
+    inlineSSRStyles: true,
+  },
+  nitro: {
+    compressPublicAssets: { gzip: true, brotli: true },
+    prerender: {
+      crawlLinks: true,
+      routes: [
+        '/', '/ambassadors', '/ambassadors/join', '/careers',
+        '/privacy-policy', '/terms-of-service',
+        '/auth/block-account', '/auth/unblock-account',
+      ],
+    },
+  },
 })

@@ -27,3 +27,18 @@ input[type=radio][data-v-98bb2ff6]{accent-color:#16A34A}textarea.input-field[dat
 .block-account-footer-bg[data-v-89d1145f]{background:none !important;position:relative;}
 .block-account-footer-bg[data-v-89d1145f]::before{content:"";position:absolute;inset:0;z-index:0;background:url(/_nuxt/footer-bg.02f9b989.png) no-repeat;background-size:cover;background-position:200px center;filter:hue-rotate(-100deg) saturate(1.2);}
 .block-account-footer-bg[data-v-89d1145f]>*{position:relative;z-index:1;}
+
+/* GuildPay micro-interactions — GPU-only (transform/opacity/shadow), so they
+   stay smooth and add no layout work. Respect reduced-motion. */
+.btn-primary, .btn { transition: transform .16s cubic-bezier(.2,.8,.3,1), box-shadow .16s ease, background-color .16s ease; }
+.btn-primary:hover, .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -10px rgba(18,161,80,.55); }
+.btn-primary:active, .btn:active { transform: translateY(0); box-shadow: 0 4px 10px -6px rgba(18,161,80,.5); }
+nav a.font-switzer, .footer a, a.font-switzer { transition: color .16s ease, opacity .16s ease; }
+nav a.font-switzer:hover { color: #16A34A; }
+/* gentle lift on the security cards and everyday-life cards */
+.bg-\[\#F6F8FA\].rounded-3xl.p-3, .overflow-clip.h-\[400px\] { transition: transform .2s cubic-bezier(.2,.8,.3,1), box-shadow .2s ease; }
+.bg-\[\#F6F8FA\].rounded-3xl.p-3:hover, .overflow-clip.h-\[400px\]:hover { transform: translateY(-4px); box-shadow: 0 16px 30px -18px rgba(10,45,28,.35); }
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary, .btn, .bg-\[\#F6F8FA\].rounded-3xl.p-3, .overflow-clip.h-\[400px\] { transition: none; }
+  .btn-primary:hover, .btn:hover, .bg-\[\#F6F8FA\].rounded-3xl.p-3:hover, .overflow-clip.h-\[400px\]:hover { transform: none; }
+}

@@ -18,7 +18,7 @@ const count = ref(0)      // how many messages are revealed
 const typing = ref(false) // incoming "typing…" indicator visible
 const body = ref<HTMLElement | null>(null)
 let timers: ReturnType<typeof setTimeout>[] = []
-let started = false
+let running = false
 
 const clear = () => { timers.forEach(clearTimeout); timers = [] }
 const scrollDown = () => nextTick(() => { if (body.value) body.value.scrollTop = body.value.scrollHeight })
@@ -42,13 +42,19 @@ function play() {
 onMounted(() => {
   const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
   if (reduced) { count.value = props.messages.length; return }
+  // Only run the timers/DOM updates while the phone is actually on screen —
+  // scrolling away stops the loop (keeps the page light), scrolling back
+  // restarts it. A hidden browser tab pauses it too.
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
-      if (e.isIntersecting && !started) { started = true; play() }
+      if (e.isIntersecting) { if (!running) { running = true; play() } }
+      else if (running) { running = false; clear() }
     })
-  }, { threshold: 0.35 })
+  }, { threshold: 0.3 })
   if (body.value) io.observe(body.value)
-  onBeforeUnmount(() => { io.disconnect(); clear() })
+  const onVis = () => { if (document.hidden && running) { running = false; clear() } }
+  document.addEventListener('visibilitychange', onVis)
+  onBeforeUnmount(() => { io.disconnect(); clear(); document.removeEventListener('visibilitychange', onVis) })
 })
 </script>
 
