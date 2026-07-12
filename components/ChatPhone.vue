@@ -68,6 +68,17 @@ function setLang(i: number) {
 }
 
 onMounted(() => {
+  // Open in the visitor's own language when we can detect it (e.g. an Arabic
+  // browser opens the chat in Arabic/RTL). Runs once on the client; the
+  // prerendered HTML stays English, and a manual chip tap always wins after.
+  if (langList.value.length > 1) {
+    const prefs = navigator.languages?.length ? navigator.languages : [navigator.language || 'en']
+    for (const pref of prefs) {
+      const base = pref.toLowerCase().split('-')[0]
+      const idx = langList.value.findIndex((l) => l.code === base)
+      if (idx >= 0) { active.value = idx; break }
+    }
+  }
   reduced = !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
   if (reduced) { count.value = msgs.value.length; return }
   const io = new IntersectionObserver((entries) => {
